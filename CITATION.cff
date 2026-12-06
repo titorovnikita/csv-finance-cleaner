@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - alias: "titorovnikita"
+title: "CSV Finance Cleaner"
+version: 0.1.0
+date-released: 2026-12-07
+url: "https://github.com/titorovnikita/csv-finance-cleaner"
+license: MIT
