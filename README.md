@@ -1,5 +1,10 @@
 # CSV Finance Cleaner (`csv-finance-cleaner`)
 
+![Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/titorovnikita/csv-finance-cleaner/blob/main/LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/titorovnikita/csv-finance-cleaner)](https://github.com/titorovnikita/csv-finance-cleaner/issues)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+
 A lightweight, zero-dependency Python CLI tool that cleans, standardizes, and summarizes messy financial CSV exports from banks, crypto platforms, and budgeting apps.
 
 ## Features
